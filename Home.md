@@ -8,3 +8,5 @@
 
 ## [Markdown de WhatsApp](markdown-whatsapp.md)
 - Detalles sobre el uso de Markdown en WhatsApp.
+
+    **Gracias por ver esto :P**
