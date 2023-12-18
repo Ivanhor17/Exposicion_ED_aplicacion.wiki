@@ -2,10 +2,6 @@
 
 WhatsApp admite ciertos elementos de formato Markdown para dar estilo a tus mensajes. A continuación, se presentan algunos ejemplos:
 
-## Texto en Negrita
-
-Puedes escribir texto en negrita colocándolo entre dos pares de asteriscos (`**`) o dos guiones bajos (`__`):
-
 ```markdown
 **Texto en Negrita** Ejemplo: **¡Hola!**
 __Texto en Negrita__ 
