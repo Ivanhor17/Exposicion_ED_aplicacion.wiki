@@ -1,4 +1,4 @@
-#  - Indice.
+# Indice
 
 ## [Configuración](configuracion.md)
 - Página dedicada a la configuración de WhatsApp.
