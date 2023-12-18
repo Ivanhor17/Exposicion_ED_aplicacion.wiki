@@ -1,1 +1,0 @@
-Página dedicada a la configuración de WhatsApp.
