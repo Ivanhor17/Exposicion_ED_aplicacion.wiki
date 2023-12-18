@@ -1,44 +1,67 @@
-# Markdown en WhatsApp
+# Uso de Markdown en WhatsApp
 
-WhatsApp admite ciertos elementos de formato Markdown para dar estilo a tus mensajes. A continuación, se presentan algunos ejemplos:
+WhatsApp admite ciertos elementos de formato Markdown para dar estilo a tus mensajes. A continuación, se presentan ejemplos detallados:
 
-```markdown
-**Texto en Negrita** Ejemplo: **¡Hola!**
-__Texto en Negrita__ 
+## **Negrita**
 
-## _Texto en Itálicas_
-Para escribir texto en cursiva, utiliza un asterisco o un guion bajo alrededor del texto:
+Sintaxis: `**Texto en negrita**` o `__Texto en negrita__`
 
-*Texto en Itálicas*
-_Texto en Itálicas_  Ejemplo: _¡Hola!_
+Ejemplo: **Hola WhatsApp**
 
-## Enlaces
-Para crear un enlace, utiliza la siguiente sintaxis:
+## **Cursiva**
 
-[Texto del Enlace](URL_del_Enlace)
-[Visita la Página Principal de WhatsApp](https://www.whatsapp.com/)
+Sintaxis: `*Texto en cursiva*` o `_Texto en cursiva_`
 
-# Hacer listas 
-## Lista no ordenada :
-Utiliza guiones, asteriscos o signos más para crear una lista no ordenada:
+Ejemplo: *Esto es texto en cursiva*
 
+## **Texto Monoespaciado (Código)**
+
+Sintaxis: \`Texto monoespaciado\`
+
+Ejemplo: `Este es un texto monoespaciado`
+
+## **Enlaces**
+
+Sintaxis: `[Texto del enlace](URL)`
+
+Ejemplo: [Ir a WhatsApp](https://www.whatsapp.com/)
+
+## **Listas no Ordenadas**
+
+Sintaxis:
+· Elemento 1
+· Elemento 2
+
+Ejemplo:
 - Elemento 1
 - Elemento 2
-- Elemento 3
+Sintaxis:
+## **Listas Ordenadas**
+Sintaxis:
+Ejemplo:
+1. Elemento 1
+2. Elemento 2
 
-## Lista Ordenada : 
-1. Primer Elemento
-2. Segundo Elemento
-3. Tercer Elemento
+## **Tachado de Palabras**
 
-## Hacer una cita
-> Esto es una cita en Whatsapp
+Sintaxis: `~~Palabra Tachada~~`
 
-# Para tachar palabras :
+Ejemplo: ~~Esto está tachado~~
 
-~ texto ~ Ejemplo: ~Hola~
-(Este no lo suele utilizar ni dios pero ahi lo tienes por que si :D)
+## **Citación (Citas)**
 
-Recuerda que WhatsApp puede tener limitaciones en términos de qué elementos de Markdown admite, y la interpretación puede variar en diferentes plataformas. Estos son solo ejemplos básicos. ¡Espero que te resulten útiles!
+Sintaxis:
+Ejemplo:
+> Esto es una cita.
+
+## **Línea Horizontal**
+
+Sintaxis:
+(---)
+Ejemplo: 
+---
+
+Recuerda que WhatsApp puede tener limitaciones en términos de qué elementos de Markdown admite.
+
 
 [Regresar al Índice](indice.md)
